@@ -19,7 +19,6 @@ export default function Footer() {
             <li><a href="/" className="hover:text-pink-400">Home</a></li>
             <li><a href="/watches" className="hover:text-pink-400">Watches</a></li>
             <li><a href="/deras" className="hover:text-pink-400">Deras</a></li>
-            <li><a href="/necklaces" className="hover:text-pink-400">Necklaces</a></li>
             <li><a href="/earrings" className="hover:text-pink-400">Earrings</a></li>
             <li><a href="/contact" className="hover:text-pink-400">Contact / Delivery</a></li>
           </ul>
